@@ -25,7 +25,7 @@
 | **언어** | Java | 17 |
 | **프레임워크** | Spring Boot | 3.5.4 |
 | **빌드 도구** | Gradle | 8.8 |
-| **메시징 큐** | Apache Kafka | - |
+| **메시징 큐** | Apache Kafka | 4.0.0 |
 | **주요 의존성** | Spring Web | - |
 | | Spring for Apache Kafka | - |
 | | Spring Boot Mail | - |
